@@ -125,7 +125,7 @@ function App(){
      className="flex items-center gap-2 
      shadow-sm border p-2 rounded-lg mb-6">
       <input
-      className="flex-1 outline-none px-3 py-2 text-gray-700
+      className="flex-1 outline-none px-2 py-2 text-gray-700
       placeholder-gray-400"
 
       type="text" value={description} onChange={(e) =>
